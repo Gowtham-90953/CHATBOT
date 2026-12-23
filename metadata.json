@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus AI – College Assistant",
+  "description": "Full-stack college information portal, role-based staff/alumni/campus map management system, and multilingual Tamil/Tanglish/English AI campus assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
